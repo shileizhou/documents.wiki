@@ -1,0 +1,1 @@
+http://livemap2018.azurewebsites.net/mapindex.html
