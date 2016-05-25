@@ -1,0 +1,1 @@
+http://www.jssor.com/demos/image-slider-2.slider
